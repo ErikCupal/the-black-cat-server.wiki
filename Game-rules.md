@@ -1,5 +1,3 @@
-# Game rules
-
 The Black Cat is a trick-taking playing card game for four players.
 It is a variant of [Hearts](https://en.wikipedia.org/wiki/Hearts).
 One of key differences is that it is played with only 32 cards, therefore German playing cards can be used as well as the French ones.
